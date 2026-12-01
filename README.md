@@ -49,6 +49,35 @@ CIFAR-10 contains 60,000 color images of size 32×32 pixels, divided into 10 cla
 - Testing Accuracy
 - Loss
 
+## Model Performance
+
+The CNN model is trained on the CIFAR-10 dataset to classify images into 10 different categories.
+
+### Evaluation
+- Training Accuracy: Add your actual result
+- Test Accuracy: Add your actual result
+- Loss: Add your actual result
+
+### Sample Predictions
+
+The model predicts image classes such as:
+- Airplane
+- Automobile
+- Bird
+- Cat
+- Deer
+- Dog
+- Frog
+- Horse
+- Ship
+- Truck
+
+### Key Learnings
+- Understanding CNN architecture.
+- Working with image datasets using PyTorch.
+- Learning convolution and pooling operations.
+- Training and evaluating deep learning models.
+
 ## Project Structure
 ```text
 CNN-CIFAR10-Image-Classification/
